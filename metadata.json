@@ -1,0 +1,6 @@
+{
+  "name": "AI Lead Scoring",
+  "description": "Intelligent Lead Scoring & Conversion Prediction System with Gemini AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
